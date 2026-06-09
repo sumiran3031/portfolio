@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sumiran Paparkar — Full Stack Developer</title>
+  <meta name="description" content="Sumiran Paparkar — Aspiring Full Stack Java + AI Developer. BE ENTC student at Indira College of Engineering and Management, Pune." />
+  <meta name="keywords" content="Sumiran Paparkar, Full Stack Developer, Java Developer, Frontend Developer, React, Spring Boot, Pune" />
+  <meta property="og:title" content="Sumiran Paparkar — Full Stack Developer" />
+  <meta property="og:description" content="Aspiring Full Stack Java + AI Developer building real-world projects." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">HardWorking<span class="dot">.</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#journey">Journey</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="https://github.com/sumiran3031" target="_blank" class="nav-cta">
+        <i class="fab fa-github"></i> GitHub
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#journey">Journey</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="hero-bg">
+      <div class="grid-lines"></div>
+      <div class="glow glow-1"></div>
+      <div class="glow glow-2"></div>
+    </div>
+    <div class="hero-inner">
+      <div class="hero-tag"><span class="status-dot"></span> Open to internships & opportunities</div>
+      <h1 class="hero-name">
+        Hi, I'm <span class="name-highlight">Sumiran Paparkar</span> <span class="wave">👋</span>
+      </h1>
+      <div class="hero-title">
+        <span class="static-text">I build - </span>
+        <span class="typed-wrapper"><span id="typed"></span><span class="cursor">|</span></span>
+      </div>
+      <p class="hero-desc">
+        BE ENTC student at Indira College of Engineering and Management, Pune.<br/>
+        Building in public — Core Java → Spring Boot → React → AI Agents.
+      </p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn-primary">View My Work</a>
+        <a href="https://github.com/sumiran3031" target="_blank" class="btn-outline">
+          <i class="fab fa-github"></i> GitHub
+        </a>
+        <a href="https://www.linkedin.com/in/sumiran-paparkar/" target="_blank" class="btn-outline">
+          <i class="fab fa-linkedin"></i> LinkedIn
+        </a>
+        <a href="mailto:sumiranpaparkar@gmail.com" class="btn-outline">
+          <i class="fa fa-envelope"></i> Contact
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-n">4+</span><span class="stat-l">Projects Built</span></div>
+        <div class="stat-div"></div>
+        <div class="stat"><span class="stat-n">85+</span><span class="stat-l">GitHub Commits</span></div>
+        <div class="stat-div"></div>
+        <div class="stat"><span class="stat-n">6+</span><span class="stat-l">Technologies</span></div>
+      </div>
+    </div>
+    <div class="hero-scroll"><span>scroll</span><i class="fa fa-arrow-down"></i></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-label">01 — About Me</div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h2 class="section-title">I don't just write code.<br/>I solve problems.</h2>
+          <p>
+            I'm Sumiran — a Full Stack developer in the making, currently in my BE ENTC program at Indira College of Engineering and Management, Pune. I started with Core Java fundamentals and I'm building my way up to Spring Boot, React, and eventually AI-powered applications.
+          </p>
+          <p>
+            What drives me isn't just syntax — it's the moment when something I built actually works for a real user. I've shipped a live weather app, an arcade quiz engine, a task manager, and more — all publicly available and deployable.
+          </p>
+          <p>
+            I believe in learning by building. Every project on my GitHub is something I've pushed from scratch, written real commit messages for, and deployed. No tutorials left half-finished.
+          </p>
+          <div class="about-chips">
+            <span>☕ Java first principles</span>
+            <span>🌐 Building in public</span>
+            <span>🎯 Goal: Job-ready by end of 2026</span>
+            <span>📍 Pune, India</span>
+          </div>
+        </div>
+        <div class="about-card">
+          <div class="code-block">
+            <div class="code-header">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="code-filename">sumiran.java</span>
+            </div>
+            <pre class="code-body"><span class="c-keyword">public class</span> <span class="c-class">Sumiran</span> {
+
+  <span class="c-keyword">String</span> role = <span class="c-str">"Full Stack Dev"</span>;
+  <span class="c-keyword">String</span> location = <span class="c-str">"Pune, India"</span>;
+  <span class="c-keyword">boolean</span> openToWork = <span class="c-bool">true</span>;
+
+  <span class="c-keyword">String[]</span> currentlyLearning = {
+    <span class="c-str">"Spring Boot"</span>,
+    <span class="c-str">"React"</span>,
+    <span class="c-str">"DSA"</span>
+  };
+
+  <span class="c-keyword">String</span> goal = <span class="c-str">"Build. Ship. Repeat."</span>;
+}</pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <div class="section-label">02 — Skills</div>
+      <h2 class="section-title">What I work with</h2>
+      <p class="section-sub">Technologies I've used to build real, deployed projects.</p>
+
+      <div class="skills-grid">
+
+        <div class="skill-cat">
+          <div class="skill-cat-title"><i class="fa fa-code"></i> Languages</div>
+          <div class="skill-items">
+            <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java"/>Java</div>
+            <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JS"/>JavaScript</div>
+            <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML"/>HTML5</div>
+            <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS"/>CSS3</div>
+          </div>
+        </div>
+
+        <div class="skill-cat">
+          <div class="skill-cat-title"><i class="fa fa-layer-group"></i> Frameworks & Tools</div>
+          <div class="skill-items">
+            <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring"/>Spring Boot</div>
+            <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React"/>React <span class="learning-tag">learning</span></div>
+            <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git"/>Git</div>
+            <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub"/>GitHub</div>
+          </div>
+        </div>
+
+        <div class="skill-cat">
+          <div class="skill-cat-title"><i class="fa fa-database"></i> Database</div>
+          <div class="skill-items">
+            <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL"/>MySQL</div>
+            <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" alt="IntelliJ"/>IntelliJ</div>
+            <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VSCode"/>VS Code</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-label">03 — Projects</div>
+      <h2 class="section-title">Things I've built & shipped</h2>
+      <p class="section-sub">All projects are live — click the demo links to see them in action.</p>
+
+      <div class="projects-grid">
+
+        <div class="project-card featured">
+          <div class="project-top">
+            <div class="project-icon">🧠</div>
+            <div class="project-links">
+              <a href="https://github.com/sumiran3031/quiz-app" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+              <a href="https://sumiran3031.github.io/quiz-app/" target="_blank" title="Live Demo"><i class="fa fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+          <div class="project-tag">Featured</div>
+          <h3>QUIZ.EXE — Arcade Quiz Engine</h3>
+          <p>A full-featured quiz platform with 6 knowledge categories, 3 difficulty levels, an animated SVG countdown timer, streak multipliers, time-bonus scoring, and a complete results review screen. Built entirely with vanilla JavaScript and dynamic DOM generation — no frameworks.</p>
+          <div class="project-stack">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>SVG Animation</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-top">
+            <div class="project-icon">🌤️</div>
+            <div class="project-links">
+              <a href="https://github.com/sumiran3031/weather-app" target="_blank"><i class="fab fa-github"></i></a>
+              <a href="https://sumiran3031.github.io/weather-app/" target="_blank"><i class="fa fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+          <h3>Weather App</h3>
+          <p>Real-time weather data for any city worldwide using the OpenWeatherMap REST API. Features async/await data fetching, live JSON parsing, glassmorphism UI, and graceful error handling for invalid queries.</p>
+          <div class="project-stack">
+            <span>JavaScript</span><span>Fetch API</span><span>REST API</span><span>CSS3</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-top">
+            <div class="project-icon">✅</div>
+            <div class="project-links">
+              <a href="https://github.com/sumiran3031/task-manager" target="_blank"><i class="fab fa-github"></i></a>
+              <a href="https://sumiran3031.github.io/task-manager/" target="_blank"><i class="fa fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+          <h3>TaskFlow — Task Manager</h3>
+          <p>A productivity app with category filtering, priority levels, due dates, progress tracking, and persistent localStorage state. Demonstrates real application state management without any external libraries.</p>
+          <div class="project-stack">
+            <span>JavaScript</span><span>localStorage</span><span>HTML5</span><span>CSS3</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-top">
+            <div class="project-icon">🔢</div>
+            <div class="project-links">
+              <a href="https://github.com/sumiran3031/calculator" target="_blank"><i class="fab fa-github"></i></a>
+              <a href="https://sumiran3031.github.io/calculator/" target="_blank"><i class="fa fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+          <h3>Calculator App</h3>
+          <p>A fully functional calculator with chained operations, decimal support, keyboard input, division-by-zero error handling, and floating-point precision fixes. Clean state management across all operations.</p>
+          <div class="project-stack">
+            <span>JavaScript</span><span>DOM Events</span><span>CSS Grid</span><span>HTML5</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-top">
+            <div class="project-icon">☕</div>
+            <div class="project-links">
+              <a href="https://github.com/sumiran3031/java-fundamentals" target="_blank"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <h3>Java Fundamentals</h3>
+          <p>82+ Java programs covering Core Java from scratch — variables, OOP, collections, streams, and multithreading. A structured learning repository showing consistent daily practice and depth of understanding.</p>
+          <div class="project-stack">
+            <span>Java</span><span>OOP</span><span>Collections</span><span>Streams</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-top">
+            <div class="project-icon">💻</div>
+            <div class="project-links">
+              <a href="https://github.com/sumiran3031/LeetCode_Solutions" target="_blank"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <h3>LeetCode Solutions</h3>
+          <p>Daily DSA problem-solving in Java — Arrays, Strings, Dynamic Programming, and more. Goal: 300+ problems. Shows consistent algorithmic thinking and commitment to interview preparation.</p>
+          <div class="project-stack">
+            <span>Java</span><span>DSA</span><span>Algorithms</span><span>LeetCode</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNEY -->
+  <section id="journey" class="section section-alt">
+    <div class="container">
+      <div class="section-label">04 — Journey</div>
+      <h2 class="section-title">How I got here</h2>
+
+      <div class="timeline">
+
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-date">2026 — Present</div>
+          <div class="tl-card">
+            <h4>Building Full Stack Skills</h4>
+            <p>Shipping 4+ frontend projects (Calculator, Weather App, Quiz Engine, Task Manager). Learning React and preparing for Spring Boot backend development. Solving DSA problems daily on LeetCode.</p>
+            <div class="tl-tags"><span>HTML/CSS/JS</span><span>Java</span><span>DSA</span><span>GitHub</span></div>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-date">2025</div>
+          <div class="tl-card">
+            <h4>Core Java Deep Dive</h4>
+            <p>Built 82+ Java programs from scratch — mastering OOP, Collections, Streams, and Multithreading. Started the java-fundamentals public repository to track and share progress openly.</p>
+            <div class="tl-tags"><span>Java OOP</span><span>Collections</span><span>Streams</span><span>Multithreading</span></div>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-date">2023 — Present</div>
+          <div class="tl-card">
+            <h4>BE Electronics & Telecommunication Engineering</h4>
+            <p>Pursuing Bachelor of Engineering in ENTC at Indira College of Engineering and Management, Pune. Building a strong foundation in both hardware fundamentals and software engineering.</p>
+            <div class="tl-tags"><span>ICEM Pune</span><span>BE ENTC</span></div>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot tl-dot-future"></div>
+          <div class="tl-date">Goal — End of 2026</div>
+          <div class="tl-card tl-card-future">
+            <h4>Job-Ready Full Stack Java Developer</h4>
+            <p>Complete the roadmap: Core Java → Spring Boot → React → AI Agents. Land a Software Developer or Full Stack Developer role / internship.</p>
+            <div class="tl-tags"><span>Spring Boot</span><span>React</span><span>AI Agents</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- GITHUB STATS -->
+  <section class="section">
+    <div class="container">
+      <div class="section-label">05 — GitHub Activity</div>
+      <h2 class="section-title">Building consistently</h2>
+      <div class="github-stats">
+        <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=sumiran3031&show_icons=true&theme=tokyonight&hide_border=true" />
+        <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=sumiran3031&theme=tokyonight&hide_border=true" alt="Top Languages" />
+        <img src="https://github-readme-streak-stats.herokuapp.com/?user=sumiran3031&theme=tokyonight&hide_border=true"/>
+      
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <div class="section-label">06 — Contact</div>
+      <div class="contact-inner">
+        <h2 class="section-title">Have an opportunity?<br/><span class="name-highlight">Let's talk.</span></h2>
+        <p class="contact-sub">I'm actively looking for internships and junior developer roles. If you have a project, an opportunity, or just want to connect — my inbox is open.</p>
+
+        <div class="contact-cards">
+          <a href="mailto:sumiranpaparkar@gmail.com" class="contact-card">
+            <i class="fa fa-envelope"></i>
+            <div>
+              <p class="cc-label">Email</p>
+              <p class="cc-val">sumiranpaparkar@gmail.com</p>
+            </div>
+          </a>
+          <a href="https://www.linkedin.com/in/sumiran-paparkar/" target="_blank" class="contact-card">
+            <i class="fab fa-linkedin"></i>
+            <div>
+              <p class="cc-label">LinkedIn</p>
+              <p class="cc-val">in/sumiran-paparkar</p>
+            </div>
+          </a>
+          <a href="https://github.com/sumiran3031" target="_blank" class="contact-card">
+            <i class="fab fa-github"></i>
+            <div>
+              <p class="cc-label">GitHub</p>
+              <p class="cc-val">github.com/sumiran3031</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="nav-logo">SP<span class="dot">.</span></span>
+      <p>Built by Sumiran Paparkar · 2026</p>
+      <div class="footer-links">
+        <a href="https://github.com/sumiran3031" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/sumiran-paparkar/" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="mailto:sumiranpaparkar@gmail.com"><i class="fa fa-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
